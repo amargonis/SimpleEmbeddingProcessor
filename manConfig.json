@@ -1,0 +1,13 @@
+{"db":{
+    "hostName":"your.server",
+    "userName":"your.username",
+    "dbName":"your.database",
+    "logmech":"LDAP"
+    },
+"log":{
+    "debug":true
+    },
+"data":{
+    "contentPath":"./data"
+    }
+}
